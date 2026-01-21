@@ -20,6 +20,7 @@ This project scrapes, cleans, and analyzes LinkedIn posts and comments, performi
 ---
 
 ## **Project Structure**
+```
 LinkedInManu/
 │
 ├── data/raw/ # Raw downloaded CSVs
@@ -29,7 +30,7 @@ LinkedInManu/
 ├── src/visualization/ # Plotting scripts
 └── src/remove_duplicates.py # Remove duplicate files
 
-
+```
 ---
 
 ## **Installation & Usage**
