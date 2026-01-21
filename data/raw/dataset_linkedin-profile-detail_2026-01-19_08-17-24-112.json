@@ -1,0 +1,329 @@
+[{
+  "basic_info": {
+    "fullname": "Manu Chandra",
+    "first_name": "Manu",
+    "last_name": "Chandra",
+    "headline": "Consumer VC, backer of brands like Mokobara, Hocco Ice Creams, The Whole Truth, Bare Anatomy, Supertails, XYXX, Chemist at Play",
+    "public_identifier": "manuchandra",
+    "profile_url": "https://linkedin.com/in/manuchandra",
+    "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQFM_RmtN5kfkg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1722776868643?e=1770249600&v=beta&t=yfixx4hp08r_S_Z9GhMQndwziaLm2m86P7MX3EUYw9g",
+    "about": "twitter: @Manu_Chandra",
+    "location": {
+      "country": "India",
+      "city": "New Delhi, Delhi",
+      "full": "New Delhi, Delhi, India",
+      "country_code": "IN"
+    },
+    "creator_hashtags": [
+      "brands",
+      "consumer",
+      "seedfunding",
+      "venturecapital"
+    ],
+    "is_creator": true,
+    "is_influencer": false,
+    "is_premium": false,
+    "open_to_work": false,
+    "created_timestamp": 1125982894000,
+    "show_follower_count": true,
+    "background_picture_url": "https://media.licdn.com/dms/image/v2/C5116AQEBeRH3DwUNPg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1549212139149?e=1770249600&v=beta&t=3VVWx13A4twCSqNU3Uo4nHZOq-z4lrf8w2Q92iUWzxg",
+    "urn": "ACoAAAA22a0BSWElwa0Uot-USHR02qK4LS0hvIM",
+    "follower_count": 47654,
+    "connection_count": 29962,
+    "current_company": "Sauce.vc",
+    "current_company_urn": "14544114",
+    "current_company_url": "https://www.linkedin.com/company/sauce-vc",
+    "top_skills": [],
+    "email": null
+  },
+  "experience": [
+    {
+      "title": "Founder and Managing Partner",
+      "company": "Sauce.vc",
+      "location": "New Delhi, Delhi, India",
+      "description": "Founder of Sauce. First investor in new age brands like Hocco Icecreams, Mokobara, Supertails, The Whole Truth Foods, XYXX Innerwear, Bare Anatomy and others.",
+      "duration": "Feb 2019 - Present · 7 yrs",
+      "start_date": {
+        "year": 2019,
+        "month": "Feb"
+      },
+      "is_current": true,
+      "company_linkedin_url": "https://www.linkedin.com/company/14544114/",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQG16qWTtQoo4A/company-logo_400_400/company-logo_400_400/0/1710496220207/sauce_vc_logo?e=1770249600&v=beta&t=HmuymSOrSpg7pLiCOOedOSrmjZggmKgrvdhPRY0w1XA",
+      "employment_type": "Full-time",
+      "location_type": "On-site",
+      "company_id": "14544114"
+    },
+    {
+      "title": "Director",
+      "company": "3i Group plc",
+      "location": "Mumbai",
+      "description": "Senior investments professional in 3i's India team. Performed across fund life cycle from fund raising, investing, portfolio management to delivering multiple successful exits.",
+      "duration": "Jun 2007 - Jan 2019 · 11 yrs 8 mos",
+      "start_date": {
+        "year": 2007,
+        "month": "Jun"
+      },
+      "end_date": {
+        "year": 2019,
+        "month": "Jan"
+      },
+      "is_current": false,
+      "company_linkedin_url": "https://www.linkedin.com/company/279402/",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQEo8-EzZlfalQ/company-logo_400_400/company-logo_400_400/0/1630524345264/3i_group_plc_logo?e=1770249600&v=beta&t=AD0qxwnrsNM2wNEtWhmXNu21z2DspvF5lrGkUHc1gJI",
+      "company_id": "279402"
+    },
+    {
+      "title": "Senior Consultant",
+      "company": "Monitor Group",
+      "description": "Advising Fortune 500 clients on growth, entry and marketing strategy",
+      "duration": "Jun 2005 - May 2007 · 2 yrs",
+      "start_date": {
+        "year": 2005,
+        "month": "Jun"
+      },
+      "end_date": {
+        "year": 2007,
+        "month": "May"
+      },
+      "is_current": false,
+      "company_linkedin_url": "https://www.linkedin.com/company/3664/"
+    },
+    {
+      "title": "Chief of Staff and Founding Member",
+      "company": "Grail Research(Integreon)",
+      "description": "Entrepreneurial role in establishment of research services firm subsequently sold to Integreon",
+      "duration": "2006 - 2007 · 1 yr",
+      "start_date": {
+        "year": 2006
+      },
+      "end_date": {
+        "year": 2007
+      },
+      "is_current": false,
+      "company_linkedin_url": "https://www.linkedin.com/company/33929356/",
+      "company_id": "33929356"
+    },
+    {
+      "title": "Management Associate",
+      "company": "Citibank N.A.",
+      "description": "Sales and operations of consumer banking products",
+      "duration": "Jun 2003 - Jun 2005 · 2 yrs 1 mo",
+      "start_date": {
+        "year": 2003,
+        "month": "Jun"
+      },
+      "end_date": {
+        "year": 2005,
+        "month": "Jun"
+      },
+      "is_current": false,
+      "company_linkedin_url": "https://www.linkedin.com/company/11448/",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4E0BAQFgF4xtqyXBcg/company-logo_400_400/company-logo_400_400/0/1719257068492/citi_logo?e=1770249600&v=beta&t=tJU4GmqeEq7UCmzSk3eW2hd7tiiWw1n5tqmXnezhLlk",
+      "company_id": "11448"
+    }
+  ],
+  "education": [
+    {
+      "school": "Indian Institute of Management Ahmedabad",
+      "degree": "PGDM",
+      "degree_name": "PGDM",
+      "duration": "Jul 2001 - Apr 2003",
+      "school_linkedin_url": "https://www.linkedin.com/company/157272/",
+      "activities": "Ratan Tata Scholar for Academic Excellence, Lehman Bros Scholar",
+      "school_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQEM7igMMa_i9w/company-logo_400_400/company-logo_400_400/0/1667468152053/iimahmedabad_logo?e=1770249600&v=beta&t=Nhx_E3PcKMPGutBwCEVha2jLHwNBxluhXqo39-3uH3A",
+      "start_date": {
+        "year": 2001,
+        "month": "Jul"
+      },
+      "end_date": {
+        "year": 2003,
+        "month": "Apr"
+      },
+      "school_id": "157272"
+    },
+    {
+      "school": "Netaji Subhas Institute of Technology",
+      "degree": "B.E., Computer Engg",
+      "degree_name": "B.E.",
+      "field_of_study": "Computer Engg",
+      "duration": "1997 - 2001",
+      "school_linkedin_url": "https://www.linkedin.com/company/394452/",
+      "school_logo_url": "https://media.licdn.com/dms/image/v2/C560BAQFCKMey0N4bag/company-logo_400_400/company-logo_400_400/0/1652259082687/netaji_subhas_institute_of_technology_logo?e=1770249600&v=beta&t=sxvEth0eaL7lNoiRattS838NMme3eY928BpZXuFob2w",
+      "start_date": {
+        "year": 1997
+      },
+      "end_date": {
+        "year": 2001
+      },
+      "school_id": "394452"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Hindi"
+    }
+  ],
+  "featured": [
+    {
+      "type": "post",
+      "title": "Hocco secures Rs 115 Cr in funding at Rs 2,000 Cr valuation led by Sauce.VC",
+      "description": "We are happy to keep backing the Hocco ice creams story, one funding scoop at a time. Sauce.vc just closed an additional Rs 115 Crore (US$ 13 million) investment with the commitment to infuse more in the coming year. On track to achieve Rs 500 Crore in scale in just their second full year, Hocco's team led by Ankit and supported by the stellar Japesh, Nirali, Roli, Prathamesh and others has delivered beyond our collective imagination.\n\nRetailers from the smallest tier 3 and rural markets are demanding Hocco's premium products (aamchi mango - Rs 150 and oh cone - Rs 90, for instance), which has been a welcome observation for me personally. Premiumisation has been a core plank for Sauce.vc's investment thesis, and it is gratifying to witness it happen fairly low down the socioeconomic pyramid, because the implications for potential scale are massive.\n\nExciting times for the India consumer story, it just keeps getting bigger every 6 months!\n\nZoeb Ali Khan Yash Dholakia CA Kunjan Ganatra\n\nhttps://lnkd.in/dbXNMsEF",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378330899106402304?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7378330899106402304%29",
+      "image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQG6CE3cd-lVog/articleshare-shrink_1280_800/B4DZmUUVAYGwAQ-/0/1759129981378?e=1769418000&v=beta&t=ZNF4KXghxldlnw7DTcGLb2Mpyq6cAy-0CJIrxqqir94",
+      "social_counts": {
+        "likes": 1106,
+        "comments": 52,
+        "reaction_counts": [
+          {
+            "type": "like",
+            "count": 1001
+          },
+          {
+            "type": "praise",
+            "count": 58
+          },
+          {
+            "type": "empathy",
+            "count": 44
+          },
+          {
+            "type": "interest",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "The Whole Truth Foods",
+      "description": "Three cheers for Rachna, Sriram and the TWT team for delivering 3.5x growth in the last two years! \n\nShashank also contributed with some good videos…",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7298294191590117376?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7298294191590117376%29",
+      "social_counts": {
+        "likes": 391,
+        "comments": 19,
+        "reaction_counts": [
+          {
+            "type": "like",
+            "count": 334
+          },
+          {
+            "type": "praise",
+            "count": 20
+          },
+          {
+            "type": "empathy",
+            "count": 20
+          },
+          {
+            "type": "entertainment",
+            "count": 15
+          },
+          {
+            "type": "appreciation",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "Sauce VC logs final close of third fund at Rs 365 crore",
+      "description": "As we announce the close of Fund 3, I would like to express gratitude firstly to our founders whose hardwork and success carries us. Secondly a big thank you to our existing LPs who sized up in a big way and to new LPs who have expressed their trust in us. Finally we are grateful for the once in a lifetime opportunity to invest in the world's strongest consumer market.\n\nThis fund was oversubscribed 3x in four weeks and it was overwhelming and tempting to raise more but right sizing was important. So my apologies to all LPs who we could not accommodate in this fund. We hope to start working with you in the future. The decision to downsize was not easy but is more a reflection of how we intend to build Sauce.vc for the very long term while staying true to our stated strategy. I feel as an early stage fund we have a small but valuable role to play along with later stage investor partners.\n\nFinally, to all new founders building in the consumer brands space, please hit us up, we invest at the preseed, pre revenue stage!\n\nYash Dholakia Zoeb Ali Khan Karan Kathpalia Padma Milhotra Vasundhara Bhagat Richa Oberoi Mayur Maheshwari \n\nhttps://lnkd.in/d_bjSmVd",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7226066457481117696?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7226066457481117696%29",
+      "image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEedtUb3SFOkA/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1745396054746?e=1769418000&v=beta&t=PGifVD1W9XibN9wmFREtA9hgTcYsY9oraUrA3Sy5hp0",
+      "social_counts": {
+        "likes": 1430,
+        "comments": 187,
+        "reaction_counts": [
+          {
+            "type": "like",
+            "count": 1275
+          },
+          {
+            "type": "praise",
+            "count": 109
+          },
+          {
+            "type": "empathy",
+            "count": 40
+          },
+          {
+            "type": "appreciation",
+            "count": 4
+          },
+          {
+            "type": "interest",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "Zepto and Blinkit threaten kiranas in ways that Bigbazaar and Amazon never could",
+      "description": "This analysis by HSBC claiming that India is expected to move from unorganised kirana to qcommerce leapfrogging modern retail completely (https://lnkd.in/d5j9WAqM) and now many others (see Ken article here:  https://lnkd.in/d2ECRpjR) is the most exciting shift in channel dynamics for consumers and brands.\n\nAs brand investors we have tracked closely the challenges that digital first founders face in adapting to general trade especially at a smaller scale when there isn't enough brand awareness/pull.\n\nYoung digital first brand teams are better positioned to gain market shares across categories on a digital channel like quick commerce, in fact possibly at an inherent advantage to larger general trade/offline distribution first brands. A small sliver of Kirana consumer wallet share is a mulitfold increase in reach and potential reach, quickly and capital efficiently for new brands.\n\nOur portfolio is now selling everything from toothpastes (Perfora), underwear (XYXX Apparels), shampoos (Innovist), protein powder (The Whole Truth Foods), ice creams (Hocco ), fresh flowers (Hoovu Fresh), sexual intimacy products (MyMuse India) and shortly even luggage (Mokobara) among other things on quick commerce platforms.\n\nLooking forward to the next decade of young scaled brands emerging without the dependence on the tough-to-crack GT route too early in their journey. \n\n",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7185986961751363584?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7185986961751363584%29",
+      "image_url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQG_qfa6rTvPGQ/articleshare-shrink_800/articleshare-shrink_800/0/1768372660087?e=1769418000&v=beta&t=VTFLR62gjheIqAiyl5P9U58Hl7_XzwOOTIlgTwBRtX8",
+      "social_counts": {
+        "likes": 938,
+        "comments": 59,
+        "reaction_counts": [
+          {
+            "type": "like",
+            "count": 861
+          },
+          {
+            "type": "interest",
+            "count": 46
+          },
+          {
+            "type": "empathy",
+            "count": 17
+          },
+          {
+            "type": "praise",
+            "count": 11
+          },
+          {
+            "type": "appreciation",
+            "count": 2
+          },
+          {
+            "type": "entertainment",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "This Entrepreneur Sold Havmor for 1000 CR & Built a LEADING Ice Cream Business Backed by Sauce.vc",
+      "description": "Thanks Shantanu for having me over and allowing me the opportunity to talk about Sauce.vc and Hocco icecreams.\n\nAs Sauce turns 5, a podcast (my very first) was a way to express gratitude to all our founders who let us be part of their journey.\n\nFor budding startups, listening to successful repeat-preneurs like Ankit is hopefully insightful. \n\nA lot of Hocco icecream was harmed in the making of this episode, thanks for editing that out :)\n\nhttps://lnkd.in/dbdJPJsT",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7179706917659762688?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7179706917659762688%29",
+      "image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQG21nF1fFH_lg/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1711976932970?e=1769418000&v=beta&t=GpfChkw8Ka1k2Fr3ybMLph-0j--lWMWZfdcVtlW1h5M",
+      "social_counts": {
+        "likes": 597,
+        "comments": 55,
+        "reaction_counts": [
+          {
+            "type": "like",
+            "count": 556
+          },
+          {
+            "type": "empathy",
+            "count": 28
+          },
+          {
+            "type": "praise",
+            "count": 12
+          },
+          {
+            "type": "interest",
+            "count": 1
+          }
+        ]
+      }
+    }
+  ]
+}]
