@@ -1,0 +1,52 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+venv/
+ENV/
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
+
+
+# Virtual environments
+lnkd/
+
+
+
+# Ignore topic modeling results
+data/results/topic/
+
+
+
+
+# --------------------
+# Logs & temp
+# --------------------
+logs/
+*.log
+tmp/
+
+
+# --------------------
+# OS / IDE
+# --------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --------------------
+# Credentials / tokens
+# --------------------
+*.env
+*.key
+*.pem
