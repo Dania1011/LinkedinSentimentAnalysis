@@ -1,6 +1,6 @@
 # LinkedIn Posts & Comments Sentiment Analysis
 
-This project scrapes, cleans, and analyzes LinkedIn posts and comments, performing sentiment analysis and producing structured outputs for easy analysis.
+This project scrapes, cleans, and analyzes LinkedIn posts and comments, performing sentiment analysis adding topic features to both posts and comments and producing structured outputs for easy analysis.
 
 ---
 
@@ -17,20 +17,7 @@ This project scrapes, cleans, and analyzes LinkedIn posts and comments, performi
   - Sentiment distributions  
   - Top commented posts  
 
----
 
-## **Project Structure**
-```
-LinkedInManu/
-│
-├── data/raw/ # Raw downloaded CSVs
-├── data/processed/ # Cleaned CSVs
-├── data/results/ # Combined outputs (CSV + JSON)
-├── src/analysis/ # Cleaning & sentiment scripts
-├── src/visualization/ # Plotting scripts
-└── src/remove_duplicates.py # Remove duplicate files
-
-```
 ---
 
 ## **Installation & Usage**
